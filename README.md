@@ -54,4 +54,4 @@ npx @marp-team/marp-cli -I . --pdf --allow-local-files
 
 - 本教材為作者自行撰寫的方法與範本，條文內容皆為**改寫摘要**，不重製 ISO 標準原文。請向 ISO / BSI / CNS 取得正式版標準。
 - 本教材不構成法律意見，亦不保證通過任何驗證機構之稽核。
-- 授權條款：待維護者決定後補上 `LICENSE`。
+- 授權條款：[CC BY 4.0](LICENSE)（可自由使用、修改、商用，需標示來源 Footprint-AI）。Footprint-AI 名稱與標誌不在此授權範圍內。
