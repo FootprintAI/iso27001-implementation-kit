@@ -7,7 +7,7 @@ count=0
 while IFS= read -r f; do
   out="slides/$(basename "${f%.md}").pdf"
   echo "==> $f -> $out"
-  npx --yes @marp-team/marp-cli@4 "$f" --pdf --allow-local-files -o "$out"
+  npx --yes @marp-team/marp-cli@4 "$f" --pdf --allow-local-files -o "$out" </dev/null
   count=$((count + 1))
 done < <(grep -rl --include='*.md' -m1 '^marp: true' . | grep -v node_modules | sort)
 echo "Built $count decks"
