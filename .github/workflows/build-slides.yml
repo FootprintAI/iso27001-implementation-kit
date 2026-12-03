@@ -32,11 +32,16 @@ jobs:
       - name: Install fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-noto-color-emoji poppler-utils
           fc-cache -f
 
       - name: Build PDFs
         run: ./scripts/build-slides.sh
+
+      # Rebuilds change PDF bytes (timestamps/IDs) even when nothing visible changed.
+      # Restore any PDF whose text + rendered pages match the committed one.
+      - name: Drop content-identical PDFs
+        run: ./scripts/restore-unchanged-pdfs.sh
 
       - name: Commit updated PDFs
         run: |
