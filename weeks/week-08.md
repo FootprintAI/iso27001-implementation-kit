@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 8 · 內部稽核、管理審查與驗證準備'
 ---
@@ -135,13 +140,17 @@ footer: 'Week 8 · 內部稽核、管理審查與驗證準備'
 
 # 本週交付物
 
-- [ ] 內部稽核報告（含 NC/OFI 清單）
-- [ ] 矯正措施單（每個 NC 一張）與追蹤表
-- [ ] 管理審查會議紀錄
-- [ ] Readiness 評估與外部驗證時程建議
-- [ ] 結案簡報與維運手冊（誰在何時做什麼）
+- ☐ 內部稽核報告（含 NC/OFI 清單）
+- ☐ 矯正措施單（每個 NC 一張）與追蹤表
+- ☐ 管理審查會議紀錄
+- ☐ Readiness 評估與外部驗證時程建議
+- ☐ 結案簡報與維運手冊（誰在何時做什麼）
+
+---
 
 # 完成標準（Gate G6）
 管審決議已記錄；每個 NC 有負責人與期限；Readiness 結論由最高管理者簽署。
+
+---
 
 # 🎓 專案結案

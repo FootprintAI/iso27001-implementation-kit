@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 4 · 風險處理與 SoA'
 ---
@@ -109,10 +114,12 @@ SoA（適用/不適用 + 理由 + 實施狀態）
 
 # 本週交付物
 
-- [ ] **風險處理計畫**
-- [ ] **SoA v1.0**
-- [ ] 殘餘風險接受紀錄（簽署）
-- [ ] 資安目標修訂版
+- ☐ **風險處理計畫**
+- ☐ **SoA v1.0**
+- ☐ 殘餘風險接受紀錄（簽署）
+- ☐ 資安目標修訂版
+
+---
 
 # 完成標準（Gate G3）
 每個「高」以上風險有處理決策；SoA 93 項皆有判定與理由；風險擁有者已簽核。

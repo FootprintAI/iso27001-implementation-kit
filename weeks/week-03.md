@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 3 · 風險評鑑'
 ---
@@ -119,10 +124,12 @@ footer: 'Week 3 · 風險評鑑'
 
 # 本週交付物
 
-- [ ] **風險評鑑程序/方法**（含準則，已核准）
-- [ ] 威脅/弱點清單（組織化版本）
-- [ ] **風險登記表 v1**（含擁有者）
-- [ ] 風險評鑑報告（摘要：Top 10 風險）
+- ☐ **風險評鑑程序/方法**（含準則，已核准）
+- ☐ 威脅/弱點清單（組織化版本）
+- ☐ **風險登記表 v1**（含擁有者）
+- ☐ 風險評鑑報告（摘要：Top 10 風險）
+
+---
 
 # 完成標準（Gate G2）
 準則經最高管理者核准；所有範圍內資產群組已評鑑；高風險皆有擁有者。

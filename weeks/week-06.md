@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 6 · 控制落地與教育訓練'
 ---
@@ -100,12 +105,14 @@ footer: 'Week 6 · 控制落地與教育訓練'
 
 # 本週交付物
 
-- [ ] 全員訓練紀錄（≥ 90% 完成，其餘有補訓日期）
-- [ ] 各領域第一輪證據包（資料夾與索引）
-- [ ] 事故桌面演練紀錄
-- [ ] 備份還原測試紀錄
-- [ ] KPI 基準值報表
-- [ ] 已知缺口清單
+- ☐ 全員訓練紀錄（≥ 90% 完成，其餘有補訓日期）
+- ☐ 各領域第一輪證據包（資料夾與索引）
+- ☐ 事故桌面演練紀錄
+- ☐ 備份還原測試紀錄
+- ☐ KPI 基準值報表
+- ☐ 已知缺口清單
+
+---
 
 # 完成標準
 SoA「已實施」項目均能指出證據位置；缺口有負責人與期限。

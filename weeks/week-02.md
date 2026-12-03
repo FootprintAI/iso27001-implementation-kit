@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 2 · 政策、組織與資產'
 ---
@@ -117,12 +122,12 @@ footer: 'Week 2 · 政策、組織與資產'
 
 # 本週交付物
 
-- [ ] **資訊安全政策**（已簽署、已傳達）
-- [ ] ISMS 組織與角色職掌表
-- [ ] 資安目標與指標（初版）
-- [ ] 文件與紀錄管理程序 + 文件清單
-- [ ] **資產清冊 v0.1** 含擁有者
-- [ ] 資訊分類與處理準則
+- ☐ **資訊安全政策**（已簽署、已傳達）
+- ☐ ISMS 組織與角色職掌表
+- ☐ 資安目標與指標（初版）
+- ☐ 文件與紀錄管理程序 + 文件清單
+- ☐ **資產清冊 v0.1** 含擁有者
+- ☐ 資訊分類與處理準則
 
 ---
 

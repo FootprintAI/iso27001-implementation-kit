@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 7 · 內部稽核員培訓與稽核準備'
 ---
@@ -110,11 +115,13 @@ footer: 'Week 7 · 內部稽核員培訓與稽核準備'
 
 # 本週交付物
 
-- [ ] 內部稽核員培訓紀錄與資格評核
-- [ ] 年度稽核方案（涵蓋 3 年週期的初稿）
-- [ ] 本次稽核計畫與通知
-- [ ] 查檢表
-- [ ] 管審會議預排與議程草案
+- ☐ 內部稽核員培訓紀錄與資格評核
+- ☐ 年度稽核方案（涵蓋 3 年週期的初稿）
+- ☐ 本次稽核計畫與通知
+- ☐ 查檢表
+- ☐ 管審會議預排與議程草案
+
+---
 
 # 完成標準（Gate G5）
 稽核員合格且獨立；計畫已核准並通知受稽單位。

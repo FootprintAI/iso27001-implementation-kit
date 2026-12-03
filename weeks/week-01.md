@@ -2,6 +2,11 @@
 marp: true
 theme: default
 paginate: true
+style: |
+  section { font-size: 24px; padding: 50px 60px; }
+  section h1 { font-size: 1.6em; }
+  section table { font-size: 0.8em; }
+  section li { margin: 0.1em 0; }
 header: '![h:30](../assets/logo.png)'
 footer: 'Week 1 · 啟動與差距分析'
 ---
@@ -107,12 +112,12 @@ footer: 'Week 1 · 啟動與差距分析'
 
 # 本週交付物
 
-- [ ] 專案計畫與會議時程
-- [ ] 推行小組名單與 RACI
-- [ ] 利害關係人與要求清單
-- [ ] **ISMS 範圍聲明（草案）**
-- [ ] **Gap Assessment 報告**
-- [ ] 最高管理者承諾書
+- ☐ 專案計畫與會議時程
+- ☐ 推行小組名單與 RACI
+- ☐ 利害關係人與要求清單
+- ☐ **ISMS 範圍聲明（草案）**
+- ☐ **Gap Assessment 報告**
+- ☐ 最高管理者承諾書
 
 ---
 
@@ -121,6 +126,8 @@ footer: 'Week 1 · 啟動與差距分析'
 - 最高管理者已簽署範圍與資源承諾
 - 每項 Gap 已有負責人
 - 管審日期已預排（建議 Week 8）
+
+---
 
 # 稽核員提醒
 條文 5.1 要求最高管理者「展現領導與承諾」，稽核時會看**會議紀錄、資源配置、政策簽署**，不是只看口頭。
