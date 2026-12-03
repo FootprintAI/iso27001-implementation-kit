@@ -51,6 +51,17 @@ footer: 'Week 7 · 內部稽核員培訓與稽核準備'
 
 ---
 
+# 選項：滾動式內部稽核
+
+可把內稽拆成多次：逐階段稽核前一階段導入的主題，最後再補足條文 4–10。
+
+- 前提：程序已發行、稽核方案已核准、稽核員獨立且有資格紀錄
+- 每次都要有計畫、查檢表、發現、NC/CAR
+
+詳見 [`condensed-track/condensed-rolling-audit.md`](../condensed-track/condensed-rolling-audit.md)
+
+---
+
 # 稽核員培訓（2 天）安排
 
 | 日 | 內容 |
