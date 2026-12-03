@@ -40,8 +40,8 @@
 ```bash
 # 需要 Node.js；單檔
 npx @marp-team/marp-cli weeks/week-01.md --pptx --allow-local-files
-# 全部輸出成 PDF
-npx @marp-team/marp-cli -I . --pdf --allow-local-files
+# 全部輸出成 PDF（與 CI 相同）
+./scripts/build-slides.sh
 ```
 
 ## 使用建議
