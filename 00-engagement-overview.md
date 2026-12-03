@@ -70,6 +70,18 @@ footer: 'ISO/IEC 27001:2022 導入輔導 · 專案總覽'
 
 ---
 
+# 另有精簡版
+
+若組織已有一定基礎、能投入較高密度的資源，可選用**精簡版**：每階段工作量約加倍，並以「滾動式內部稽核」提早累積紀錄。
+
+- 總覽：[`condensed-track/condensed-overview.md`](condensed-track/condensed-overview.md)
+- 實體安全宣導：[`condensed-track/condensed-physical-security.md`](condensed-track/condensed-physical-security.md)
+- 滾動式內稽：[`condensed-track/condensed-rolling-audit.md`](condensed-track/condensed-rolling-audit.md)
+
+目標同樣是「Stage 1 就緒」，不是取得證書。
+
+---
+
 # 里程碑與關卡（Gate）
 
 | Gate | 時點 | 通過條件 |
