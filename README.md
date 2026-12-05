@@ -21,8 +21,6 @@
 
 驗證機構通常要求在 Stage 2 前，內部稽核與管理審查都已**實際執行並留有紀錄**，且 ISMS 已運作一段時間。本教材的 Week 8 輸出即為此做準備。詳見 [`reference/certification-roadmap.md`](reference/certification-roadmap.md)。
 
-另有高密度的精簡版，見 [`condensed-track/`](condensed-track/)；同樣的界線仍然適用，只是每階段工作量加倍。
-
 ## 目錄
 
 | 路徑 | 內容 |
@@ -38,7 +36,6 @@
 | [`internal-auditor/`](internal-auditor/) | 內部稽核員培訓教材（2 天課程）與稽核實務 |
 | [`electives/`](electives/) | 選修簡報：網路與端點安全、安全開發（依客戶範圍加開） |
 | [`templates/`](templates/) | 空白範本：SoA、風險登記表、稽核計畫、查檢表、矯正措施單、管審議程等 |
-| [`condensed-track/`](condensed-track/) | 精簡版：節奏總覽、實體安全宣導、滾動式內部稽核 |
 
 ## 轉成簡報
 
