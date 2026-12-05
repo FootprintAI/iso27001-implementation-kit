@@ -36,6 +36,7 @@
 | [`reference/risk-assessment-method.md`](reference/risk-assessment-method.md) | 風險評鑑方法（資產/情境/可能性×衝擊） |
 | [`reference/certification-roadmap.md`](reference/certification-roadmap.md) | 8 週之後：運作期、Stage 1/2、證書維持 |
 | [`internal-auditor/`](internal-auditor/) | 內部稽核員培訓教材（2 天課程）與稽核實務 |
+| [`electives/`](electives/) | 選修簡報：網路與端點安全、安全開發（依客戶範圍加開） |
 | [`templates/`](templates/) | 空白範本：SoA、風險登記表、稽核計畫、查檢表、矯正措施單、管審議程等 |
 | [`condensed-track/`](condensed-track/) | 精簡版：節奏總覽、實體安全宣導、滾動式內部稽核 |
 
