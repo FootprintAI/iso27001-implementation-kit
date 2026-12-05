@@ -29,6 +29,7 @@
 |---|---|
 | [`00-engagement-overview.md`](00-engagement-overview.md) | 專案總覽：目標、角色、8 週甘特、交付物、成功條件、風險 |
 | [`weeks/week-01.md` … `week-08.md`](weeks/) | 每週一份簡報：目標、議程、作業、交付物、完成標準、稽核員提醒 |
+| [`reference/coverage-checklist.md`](reference/coverage-checklist.md) | 導入觀念盤點表：條文 4–10、Annex A 93 項與稽核觀念的教材涵蓋與客戶確認 |
 | [`reference/clauses-4-10.md`](reference/clauses-4-10.md) | 條文 4–10 要求與必備文件化資訊對照 |
 | [`reference/annex-a-2022.md`](reference/annex-a-2022.md) | Annex A 四大主題 93 項控制措施導覽、11 項新增控制 |
 | [`reference/document-hierarchy.md`](reference/document-hierarchy.md) | 四階文件架構與命名/編號建議 |
