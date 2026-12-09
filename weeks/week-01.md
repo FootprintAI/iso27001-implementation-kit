@@ -23,6 +23,17 @@ footer: 'Week 1 · 啟動與差距分析'
 
 ---
 
+<style scoped>
+section { padding: 70px 60px 40px; }
+section h1 { margin: 0 0 14px; }
+</style>
+
+# 先看全貌：這 8 週在做什麼
+
+![w:1160](../assets/isms-map.svg)
+
+---
+
 # 本週目標
 
 1. 取得最高管理者承諾與資源
