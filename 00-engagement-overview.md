@@ -55,6 +55,17 @@ footer: 'ISO/IEC 27001:2022 導入輔導 · 專案總覽'
 
 ---
 
+<style scoped>
+section { padding: 70px 60px 40px; }
+section h1 { margin: 0 0 14px; }
+</style>
+
+# ISMS 整體關係圖：從要求到持續改進
+
+![w:1160](assets/isms-map.svg)
+
+---
+
 # ISO 27001 全貌：兩大部分
 
 | 部分 | 內容 | 要不要做 |
